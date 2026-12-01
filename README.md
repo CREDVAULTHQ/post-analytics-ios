@@ -7,7 +7,7 @@ CredVault Post Analytics is a hosted analytics service for developers and busine
 In Xcode, choose **File → Add Package Dependencies** and enter:
 
 ```text
-https://github.com/T756-Tech/post-analytics-ios.git
+https://github.com/credvaulthq/post-analytics-ios.git
 ```
 
 Select version `0.1.0`.
