@@ -10,7 +10,7 @@ In Xcode, choose **File → Add Package Dependencies** and enter:
 https://github.com/credvaulthq/post-analytics-ios.git
 ```
 
-Select version `0.1.0`.
+Select version `0.1.2` (or the latest available release tag).
 
 ## Capture an event
 

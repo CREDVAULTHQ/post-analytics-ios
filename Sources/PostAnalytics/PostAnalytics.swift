@@ -23,7 +23,7 @@ public final class PostAnalytics {
         guard !event.isEmpty, !distinctId.isEmpty else { throw PostAnalyticsError.invalidConfiguration }
         var enriched = properties
         enriched["$lib"] = "post-analytics-ios"
-        enriched["$lib_version"] = "0.1.0"
+        enriched["$lib_version"] = "0.1.2"
         try await post(path: "/i/v0/e/", body: [
             "api_key": apiKey, "event": event, "distinct_id": distinctId,
             "properties": enriched, "timestamp": ISO8601DateFormatter().string(from: Date()),
